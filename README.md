@@ -1,52 +1,78 @@
-<br>Employee Attrition Prediction using Logistic Regression</b> <br><br>
+# Employee Attrition Prediction
 
-<b>Overview</b><br>
-This project builds a Logistic Regression model to predict employee attrition using an HR analytics dataset. The goal is to identify factors that influence whether an employee is likely to leave the organization.<br>
-The original dataset contains 4410 rows and 551 features, which were processed, cleaned, and reduced through feature engineering and preprocessing to improve model efficiency and interpretability.<br><br>
+A Machine Learning project to predict employee attrition using HR records, employee satisfaction surveys, and attendance patterns.
 
-<b>Dataset</b><br>
-The project uses an HR analytics dataset combined with attendance-related features.<br><br>
+## Tech Stack
+- Python, NumPy, Pandas
+- Scikit-learn
+- Matplotlib, Seaborn
+- Jupyter Notebook
 
-Key characteristics:<br>
-Original shape: 4410 × 551<br>
-Target variable: Attrition (Yes / No)<br><br>
+## Approach
 
-Data preprocessing:<br>
-Handling missing values<br>
-Feature engineering from attendance data<br>
-Encoding categorical variables<br>
-Scaling numerical features<br><br>
+- **Data Integration:** Combined five datasets containing employee information, survey responses, and attendance records.
+- **Feature Engineering:** Created features such as average working hours, average check-in time, working-hour variability, late arrival ratio, and attendance rate.
+- **Preprocessing:** Handled missing values, removed redundant columns, applied One-Hot Encoding and StandardScaler.
+- **Model Development:** Built a Logistic Regression classification pipeline using Scikit-learn.
 
-Example features used in the model:<br>
-Business Travel<br>
-Department<br>
-Marital Status<br>
-Job Role<br>
-Monthly Income<br>
-Work-life Balance<br>
-Attendance patterns<br>
-Average work hours<br><br>
+## Model Performance
 
-<b>Machine Learning Model</b><br>
-The project implements Logistic Regression using Scikit-Learn.<br><br>
+| Metric | Score |
+|---|---:|
+| Accuracy | **85.83%** |
+| Precision (Attrition) | 65% |
+| Recall (Attrition) | 25% |
+| F1-score (Attrition) | 0.37 |
 
-Pipeline Components<br>
-The ML pipeline includes:<br>
-Data preprocessing<br>
-Feature scaling<br>
-Categorical encoding<br>
-Logistic Regression classifier<br><br>
+*Evaluated on a held-out test set of 882 employees.*
 
-Libraries used:<br>
-pandas<br>
-numpy<br>
-scikit-learn<br>
-matplotlib<br>
-seaborn<br><br>
+## Getting Started
 
-<b>Model Evaluation</b><br>
-The model was evaluated using:<br>
-Accuracy<br>
-Classification Report<br>
-Confusion Matrix<br>
-ROC-AUC Score
+### 1. Clone the repository
+
+```bash
+git clone <your-repository-url>
+cd <repository-name>
+```
+
+### 2. Install dependencies
+
+```bash
+pip install numpy pandas scikit-learn matplotlib seaborn notebook
+```
+
+### 3. Download the dataset
+
+Download the HR Analytics Case Study dataset from [Kaggle](https://www.kaggle.com/datasets/vjchoudhary7/hr-analytics-case-study).
+
+Place all five CSV files in your project directory:
+
+- `general_data.csv`
+- `employee_survey_data.csv`
+- `manager_survey_data.csv`
+- `in_time.csv`
+- `out_time.csv`
+
+### 4. Run the notebook
+
+```bash
+jupyter notebook
+```
+
+Open the project notebook and execute the cells to preprocess the data, engineer features, and train the model.
+
+**Note:** Update the dataset paths in the notebook to match your local directory.
+
+## Key Learnings
+
+- Integrating multiple datasets for machine learning.
+- Feature engineering from employee attendance patterns.
+- Building preprocessing pipelines using Scikit-learn.
+- Applying classification techniques to HR analytics.
+- Evaluating models on imbalanced datasets.
+
+## Author
+
+**Ridima Jain**
+
+[GitHub](https://github.com/Logitghost)
